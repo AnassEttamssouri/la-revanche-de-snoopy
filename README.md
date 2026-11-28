@@ -232,13 +232,7 @@ Requires a Windows console supporting the display characters (CP850 / UTF-8) and
 
 ---
 
-## 👥 Team & responsibilities
 
-| Member | Level | Main responsibilities |
-|---|:-:|---|
-| Member 1 (project lead) | 1 | _to be filled_ |
-| Member 2 | 2 | _to be filled_ |
-| Member 3 | 3 | _to be filled_ |
 
 ---
 
