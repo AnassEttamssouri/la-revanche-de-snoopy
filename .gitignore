@@ -1,0 +1,9 @@
+
+test_level.c
+test_level.exe
+*.exe
+*.o
+*.obj
+
+test_password.c
+test_password.exe
