@@ -7,3 +7,21 @@ test_level.exe
 
 test_password.c
 test_password.exe
+
+test_input.c
+test_input.exe
+
+test_score.c
+test_score.exe
+
+test_snoopy.c
+test_snoopy.exe
+
+test_snoopy.c
+test_snoopy.exe
+
+test_display.c
+test_display.exe
+
+test_display.c
+test_display.exe
